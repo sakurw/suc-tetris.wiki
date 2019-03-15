@@ -2,6 +2,6 @@ sakurwの色々保存庫
 
 勝手に見てもいいぞ
 
-なんかあったらtwitter(https://twitter.com/SakurwT
+なんかあったら［twitter](https://twitter.com/SakurwT
 )にて
 
